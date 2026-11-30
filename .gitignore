@@ -4,6 +4,9 @@
 # Keep only the required project files
 !/.gitignore
 !/package.json
+!/package-lock.json
+!/tsconfig.json
+!/next-env.d.ts
 !/app/
 !/app/layout.tsx
 !/app/page.tsx
